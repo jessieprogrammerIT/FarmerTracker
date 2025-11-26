@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmerTracker - Digital Farm Record System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h1>FarmerTracker</h1>
+            <ul class="nav-links">
+                <li><a href="#problem">Problem</a></li>
+                <li><a href="#solution">Solution</a></li>
+                <li><a href="#workflow">How It Works</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#challenges">Challenges</a></li>
+                <li><a href="#records">Records</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Digital Farm Expense & Harvest Record System</h2>
+        <p>Helping farmers track expenses, income, harvest, and net profit efficiently.</p>
+    </section>
+
+    <!-- Problem Statement -->
+    <section id="problem" class="content-section">
+        <h2>Problem Statement</h2>
+        <p>Farmers often struggle to keep track of expenses, income, and harvest records manually. This affects productivity, financial planning, and decision-making. Small-scale farmers, cooperatives, and agricultural agencies are most affected.</p>
+    </section>
+
+    <!-- Proposed Solution -->
+    <section id="solution" class="content-section">
+        <h2>Proposed Solution</h2>
+        <p>FarmTrack is a simple web-based tool that allows farmers to log expenses, track income, record harvest, and calculate net profit automatically. It is easy to use and accessible from any device.</p>
+    </section>
+
+    <!-- How It Works -->
+    <section id="workflow" class="content-section">
+        <h2>How It Works</h2>
+        <ol>
+            <li>Farmer logs in to the website.</li>
+            <li>Adds daily expenses for seeds, fertilizers, labor, and tools.</li>
+            <li>Logs harvest details including yield, income, date, and notes.</li>
+            <li>System calculates total expenses, total income, and net profit.</li>
+            <li>Data can be exported or reviewed anytime.</li>
+        </ol>
+        <p>Tech tools used: HTML, CSS, JavaScript (for interactivity), optional backend in PHP/MySQL for full tracking.</p>
+    </section>
+
+    <!-- Benefits -->
+    <section id="benefits" class="content-section">
+        <h2>Benefits</h2>
+        <ul>
+            <li><strong>Farmers:</strong> Easy record-keeping, better financial management.</li>
+            <li><strong>Buyers:</strong> Clear records of production and harvest.</li>
+            <li><strong>Government/Agencies:</strong> Improved data for planning and support programs.</li>
+        </ul>
+    </section>
+
+    <!-- Challenges -->
+    <section id="challenges" class="content-section">
+        <h2>Challenges / Limitations</h2>
+        <ul>
+            <li>Initial cost of devices or internet access.</li>
+            <li>Requires basic tech skills for some farmers.</li>
+            <li>Data privacy and security concerns.</li>
+        </ul>
+    </section>
+
+    <!-- Records Section -->
+    <section id="records" class="content-section">
+        <h2>Farm Records</h2>
+
+        <!-- Expense Form -->
+        <h3>Add Expense</h3>
+        <form id="expense-form">
+            <input type="text" id="expense-name" placeholder="Expense Name" required>
+            <input type="number" id="expense-amount" placeholder="Amount" required>
+            <button type="submit">Add Expense</button>
+        </form>
+
+        <table id="expense-table">
+            <thead>
+                <tr>
+                    <th>Expense Name</th>
+                    <th>Amount</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Expenses will appear here -->
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td>Total Expenses</td>
+                    <td id="total-expense">0</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <!-- Harvest Form -->
+        <h3>Add Harvest</h3>
+        <form id="harvest-form">
+            <input type="text" id="harvest-name" placeholder="Crop Name" required>
+            <input type="number" id="harvest-yield" placeholder="Yield (kg)" required>
+            <input type="number" id="harvest-income" placeholder="Income from Harvest" required>
+            <textarea id="harvest-notes" placeholder="Notes"></textarea>
+            <button type="submit">Add Harvest</button>
+        </form>
+
+        <table id="harvest-table">
+            <thead>
+                <tr>
+                    <th>Crop</th>
+                    <th>Yield (kg)</th>
+                    <th>Income</th>
+                    <th>Notes</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Harvests will appear here -->
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="2">Total Income</td>
+                    <td id="total-income">0</td>
+                    <td>Net Profit: <span id="net-profit">0</span></td>
+                </tr>
+            </tfoot>
+        </table>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 FarmTrack. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
